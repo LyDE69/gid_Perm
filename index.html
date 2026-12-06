@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Влюблю вас в Пермь за 1 день: живой гид Евгения, малые группы до 8, трансфер из отеля, Кунгур, Каменный город, Хохловка. 1200+ счастливых гостей, рейтинг 4.9.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <title>Евгения — влюблю вас в Пермь за 1 день | Гид по Перми и краю</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Пастельные пятна на фоне -->
+  <div class="blobs"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+  <!-- Верхняя плашка как на примере -->
+  <div class="urgency-bar">🔥 Лето разбирают быстро — на эти выходные осталось <b>3 места</b>. Напишите мне сегодня, завтра может не быть.</div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">🧭 Евгения<span>гид по Перми</span></div>
+      <nav class="nav" id="nav">
+        <a href="#tours">Туры</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#prices">Цены</a>
+        <a href="#about">Обо мне</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="top-right">
+        <div class="lang-switch">
+          <a href="index.html" class="lang-flag active" title="Русская версия" aria-label="Русская версия"><span class="flag flag-ru" aria-hidden="true"></span>RU</a>
+          <a href="index-de.html" class="lang-flag" title="Deutsche Version" aria-label="Deutsche Version"><span class="flag flag-de" aria-hidden="true"></span>DE</a>
+        </div>
+        <span class="phone">+7 (900) 000-00-00</span>
+        <a href="#contacts" class="btn btn-blue small">Занять место</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран: слева заголовок, справа 4 фото -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">⭐ 4.9 из 5 • 1200+ гостей • отвечаю за 2 часа</p>
+        <h1 class="script-title">Влюблю вас<br>в Пермь за 1 день</h1>
+        <p class="hero-sub">Привет, я Евгения — пермячка и гид. Без нудных дат и «посмотрите налево». Вместо этого — истории, от которых мурашки, места, куда сами не доедете, и фото, за которые скажете спасибо.</p>
+        <p class="hero-pain">Приехали на 2–3 дня и боитесь <b>потратить их впустую</b>? Я заберу вас из отеля, всё продумаю и верну влюблёнными — хоть в дождь, хоть с детьми.</p>
+
+        <div class="hero-bar">
+          <div class="hero-bar-item">📍 <b>Заберу из отеля</b><br><small>вокзал и аэропорт тоже</small></div>
+          <div class="hero-bar-item">⏱️ <b>от 2,5 часов</b><br><small>до целого дня в краю</small></div>
+          <a href="#contacts" class="btn btn-blue">Подобрать тур под мои даты</a>
+        </div>
+        <p class="hero-guarantee">🛡️ Не понравится первый час — верну деньги. Так уверена, что вам зайдёт.</p>
+
+        <div class="hero-buttons">
+          <a href="https://wa.me/79000000000?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%8F!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D1%8E%20%D0%BF%D0%BE%20%D0%9F%D0%B5%D1%80%D0%BC%D0%B8" class="btn btn-whats">Написать в WhatsApp</a>
+          <a href="https://t.me/evgenia_perm" target="_blank" class="btn btn-tg">✈️ Telegram</a>
+          <a href="https://max.ru/evgenia_perm" target="_blank" class="btn btn-max">MAX</a>
+        </div>
+      </div>
+
+      <div class="hero-photos">
+        <figure class="ph"><img src="images/tour1-centr.jpg" alt="Центр Перми — эспланада" class="photo r" loading="eager" decoding="async"><figcaption>Увидите настоящий центр</figcaption></figure>
+        <figure class="ph"><img src="images/perm.jpg" alt="Пермь набережная Камы" class="photo r" loading="eager" decoding="async"><figcaption>Кама, от которой дух захватывает</figcaption></figure>
+        <figure class="ph"><img src="images/tour3-kungur.jpg" alt="Кунгурская пещера" class="photo r" loading="lazy" decoding="async"><figcaption>Спуститесь в ледяную сказку</figcaption></figure>
+        <figure class="ph"><img src="images/tour4-kamen.jpg" alt="Каменный город" class="photo r" loading="lazy" decoding="async"><figcaption>Заблудитесь в Каменном городе</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z"/></svg></div>
+
+  <!-- Обо мне: слева коллаж, справа текст -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-photos">
+        <figure class="ph"><img src="images/evgenia 2.jpg" alt="Евгения — гид, улыбается" class="photo r big" loading="lazy" decoding="async"><figcaption>Это я — Евгения</figcaption></figure>
+        <figure class="ph"><img src="images/tour5-hohlovka.jpg" alt="Хохловка" class="photo r small-a" loading="lazy" decoding="async"><figcaption>Хохловка</figcaption></figure>
+        <figure class="ph"><img src="images/tour2-art.jpg" alt="Арт Пермь" class="photo r small-b" loading="lazy" decoding="async"><figcaption>Арт-Пермь</figcaption></figure>
+      </div>
+      <div>
+        <h2 class="script-title">Привет, я Евгения!</h2>
+        <p class="about-lead">Я не «экскурсовод с указкой». Я — та подруга-пермячка, которая <b>покажет город изнутри</b>: где целуются на закате, где прячется старый купеческий город и почему пермяки — «солёные уши».</p>
+        <p>6 лет, 1200+ гостей. Мои туристы пишут: «мы думали, Пермь — на 1 вечер, а остались на 3 дня». Я знаю, где вкусные посикунчики, как не замёрзнуть в пещере и где сделать то самое фото без толпы.</p>
+        <div class="quote">«Моя цель — чтобы вы уехали и всем рассказывали: ты не представляешь, какая Пермь!»</div>
+        <div class="stats">
+          <div class="stat s1"><span class="stat-icon">🧭</span><b>6 лет</b><span>влюбляю в Пермь и кайфую</span></div>
+          <div class="stat s2"><span class="stat-icon">💙</span><b>1200+</b><span>счастливых гостей</span></div>
+          <div class="stat s3"><span class="stat-icon">⭐</span><b>4.9</b><span>средняя оценка туров</span></div>
+        </div>
+        <a href="#contacts" class="btn btn-blue">Познакомиться и выбрать дату</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wave flip" aria-hidden="true"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z"/></svg></div>
+
+  <!-- Туры -->
+  <section id="tours" class="section light">
+    <div class="container">
+      <h2 class="script-title">Выбери своё приключение</h2>
+      <p class="subtitle">Каждый тур — это готовый счастливый день: я всё продумала, тебе осталось только наслаждаться • нажми на фото, чтобы увеличить</p>
+      <div class="cards">
+        <div class="card reveal">
+          <span class="sticker pink">ХИТ! берут чаще всего</span>
+          <img src="images/tour1-centr.jpg" alt="Центр Перми" class="photo r tour-photo" id="centrPhoto" data-sphere="perm-centr" loading="lazy" decoding="async">
+          <span class="sphere-hint" aria-hidden="true">✨ Наведи — фото оживут • Кликни — откроется шар</span>
+          <div class="sphere-peek" aria-hidden="true"><div class="sphere-peek-ring"></div></div>
+          <h3>Пермь за 3 часа — влюбиться с первого взгляда</h3>
+          <p class="tag">идеально для первого дня • пешая</p>
+          <p>Пройдём от эспланады до Камы без толп и учебников. Потрёте нос медведю на счастье, узнаете, где загадывать желание, и сделаете фото у «Счастья не за горами» без очереди.</p>
+          <p class="tour-for">👉 тебе, если в Перми впервые и времени мало</p>
+          <p class="tour-price"><b>3 часа • от 6 000 ₽ за компанию</b></p>
+          <a href="#contacts" class="btn btn-blue small tour-cta" data-tour="Пермь за 3 часа">Хочу этот тур</a>
+        </div>
+        <div class="card reveal">
+          <span class="sticker yellow">для любопытных</span>
+          <img src="images/tour2-art.jpg" alt="Арт Пермь" class="photo r tour-photo" loading="lazy" decoding="async">
+          <h3>Арт-Пермь и легенды — город без открыток</h3>
+          <p class="tag">не как у всех • пешая</p>
+          <p>Дворы, стрит-арт, купеческие особняки и мистика Мотовилихи. Расскажу, где снимали «Реальные пацаны» и почему ночью лучше не ходить одной улице.</p>
+          <p class="tour-for">👉 тебе, если «обычные экскурсии» наводят скуку</p>
+          <p class="tour-price"><b>2,5 часа • от 5 000 ₽ за компанию</b></p>
+          <a href="#contacts" class="btn btn-blue small tour-cta" data-tour="Арт-Пермь и легенды">Хочу этот тур</a>
+        </div>
+        <div class="card reveal">
+          <span class="sticker blue">дети в восторге</span>
+          <img src="images/tour3-kungur.jpg" alt="Кунгур" class="photo r tour-photo" loading="lazy" decoding="async">
+          <h3>Кунгурская пещера — ледяная сказка</h3>
+          <p class="tag">главное чудо края • 1 день, всё включено</p>
+          <p>Спустимся в гроты с тысячелетним льдом, а потом — пряники и чай в старом купеческом Кунгуре. Я заберу из отеля, дам тёплую накидку и буду рядом в темноте.</p>
+          <p class="tour-for">👉 тебе, если едешь с детьми или хочешь «вау» за 1 день</p>
+          <p class="tour-price"><b>8 часов • от 14 000 ₽ за компанию</b></p>
+          <a href="#contacts" class="btn btn-blue small tour-cta" data-tour="Кунгурская пещера">Хочу этот тур</a>
+        </div>
+        <div class="card reveal">
+          <span class="sticker green">моё любимое</span>
+          <img src="images/tour4-kamen.jpg" alt="Каменный город" class="photo r tour-photo" loading="lazy" decoding="async">
+          <h3>Каменный город — Урал, от которого мурашки</h3>
+          <p class="tag">природа и трекинг • 1 день, всё включено</p>
+          <p>Лабиринт скал, Усьвинские столбы и чай из термоса на вершине с видом на тайгу. Помогу с маршрутом, подам руку, сфотографирую так, что все спросят «где это?!»</p>
+          <p class="tour-for">👉 тебе, если хочешь перезагрузиться и привезти лучшие фото года</p>
+          <p class="tour-price"><b>10 часов • от 16 000 ₽ за компанию</b></p>
+          <a href="#contacts" class="btn btn-blue small tour-cta" data-tour="Каменный город">Хочу этот тур</a>
+        </div>
+        <div class="card reveal">
+          <img src="images/tour5-hohlovka.jpg" alt="Хохловка" class="photo r tour-photo" loading="lazy" decoding="async">
+          <h3>Хохловка и Белогорье — душа Урала</h3>
+          <p class="tag">спокойный и красивый • культура</p>
+          <p>Деревянные избы на берегу Камы и белоснежный монастырь на горе — «Уральский Афон». Тишина, колокола, простор. Уедешь умиротворённым.</p>
+          <p class="tour-for">👉 тебе, если устал от суеты и хочешь тишины</p>
+          <p class="tour-price"><b>7 часов • от 12 000 ₽ за компанию</b></p>
+          <a href="#contacts" class="btn btn-blue small tour-cta" data-tour="Хохловка и Белогорье">Хочу этот тур</a>
+        </div>
+      </div>
+      <p class="tours-bottom">Не знаешь, что выбрать? <a href="#contacts">Напиши мне даты</a> — честно скажу, что тебе подойдёт, даже если это самый дешёвый тур.</p>
+    </div>
+  </section>
+
+  <!-- Галерея -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="script-title">Галерея</h2>
+      <p class="subtitle">Кадры с моих туров • нажми, чтобы увеличить</p>
+      <div class="filters" role="group" aria-label="Фильтр фото">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="perm">Пермь</button>
+        <button class="filter-btn" data-filter="krai">Край</button>
+      </div>
+      <div class="gallery-grid">
+        <figure class="ph g-item reveal" data-cat="perm"><img src="images/tour1-centr.jpg" alt="Эспланада в центре Перми" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Эспланада</figcaption></figure>
+        <figure class="ph g-item reveal" data-cat="perm"><img src="images/perm.jpg" alt="Набережная Камы в Перми" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Набережная Камы</figcaption></figure>
+        <figure class="ph g-item reveal" data-cat="perm"><img src="images/tour2-art.jpg" alt="Стрит-арт в Перми" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Стрит-арт</figcaption></figure>
+        <figure class="ph g-item reveal" data-cat="krai"><img src="images/tour3-kungur.jpg" alt="Ледяные гроты Кунгурской пещеры" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Кунгурская пещера</figcaption></figure>
+        <figure class="ph g-item reveal" data-cat="krai"><img src="images/tour4-kamen.jpg" alt="Скалы Каменного города" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Каменный город</figcaption></figure>
+        <figure class="ph g-item reveal" data-cat="krai"><img src="images/tour5-hohlovka.jpg" alt="Музей Хохловка на берегу Камы" class="photo r gallery-photo" loading="lazy" decoding="async"><figcaption>Хохловка</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Цены -->
+  <section id="prices" class="section light">
+    <div class="container">
+      <h2 class="script-title">Цены</h2>
+      <p class="subtitle">Честно и без доплат на месте • трансфер, билеты и чай уже внутри</p>
+      <div class="price-wrap reveal">
+        <table class="price-table">
+          <thead>
+            <tr><th>Тур</th><th>Время</th><th>Цена за группу до 4 чел.</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>Пермь за 3 часа</b><span class="tag">пешая • центр</span></td><td>3 часа</td><td><b>6 000 ₽</b><br><small>+1 000 ₽ за гостя (до 8)</small></td><td><a href="#contacts" class="btn btn-blue small" data-tour="Пермь за 3 часа">Хочу</a></td></tr>
+            <tr><td><b>Арт-Пермь и легенды</b><span class="tag">пешая • стрит-арт</span></td><td>2,5 часа</td><td><b>5 000 ₽</b><br><small>+1 000 ₽ за гостя (до 8)</small></td><td><a href="#contacts" class="btn btn-blue small" data-tour="Арт-Пермь и легенды">Хочу</a></td></tr>
+            <tr class="hit"><td><b>Кунгурская пещера</b><span class="tag">край • 1 день</span></td><td>8 часов</td><td><b>14 000 ₽</b><br><small>+2 000 ₽ за гостя (до 8)</small></td><td><a href="#contacts" class="btn btn-blue small" data-tour="Кунгурская пещера">Хочу</a></td></tr>
+            <tr><td><b>Каменный город</b><span class="tag">край • природа</span></td><td>10 часов</td><td><b>16 000 ₽</b><br><small>+2 000 ₽ за гостя (до 8)</small></td><td><a href="#contacts" class="btn btn-blue small" data-tour="Каменный город">Хочу</a></td></tr>
+            <tr><td><b>Хохловка и Белогорье</b><span class="tag">край • культура</span></td><td>7 часов</td><td><b>12 000 ₽</b><br><small>+2 000 ₽ за гостя (до 8)</small></td><td><a href="#contacts" class="btn btn-blue small" data-tour="Хохловка и Белогорье">Хочу</a></td></tr>
+          </tbody>
+        </table>
+        <p class="price-note">В цену уже включены: трансфер из отеля, билеты, чай и фото-помощь. Детям до 7 лет — бесплатно. Предоплата 20% для выездов за город.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Преимущества как на картинке -->
+  <section id="plus" class="section">
+    <div class="container">
+      <h2 class="script-title">Со мной спокойно</h2>
+      <p class="subtitle">Я беру все заботы на себя — ты просто наслаждаешься</p>
+      <div class="plus-grid">
+        <div class="plus reveal"><div class="icon">👥</div><b>Только свои, до 8 человек</b><p>Никаких автобусов на 40 человек. Тихо, уютно, можно спрашивать что угодно.</p></div>
+        <div class="plus blue reveal"><div class="icon">🚐</div><b>Заберу и верну</b><p>Отель, вокзал, аэропорт. Билеты уже куплены, маршрут продуман, чай в термосе.</p></div>
+        <div class="plus reveal"><div class="icon">📸</div><b>Уедешь с крутыми фото</b><p>Знаю все ракурсы без толпы и сфотографирую тебя — не надо просить прохожих.</p></div>
+        <div class="plus blue reveal"><div class="icon">💙</div><b>Без сюрпризов по деньгам</b><p>Цена из раздела «Цены» — финальная. Не понравился первый час — верну деньги.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section id="reviews" class="section light">
+    <div class="container">
+      <h2 class="script-title">Гости говорят лучше меня</h2>
+      <p class="subtitle">⭐ 4.9 из 5 • 200+ отзывов на картах и в личке • вот последние</p>
+      <div class="cards">
+        <div class="card small reveal"><div class="stars">★★★★★</div>«Думали, Пермь — это пересадка на сутки. После 3 часов с Евгенией продлили отель ещё на 2 дня! Про медведя и „солёные уши“ теперь рассказываем всем дома.»<br><b>— Анна, Москва</b><br><small>тур «Пермь за 3 часа»</small></div>
+        <div class="card small reveal"><div class="stars">★★★★★</div>«Боялась, что 10 часов в Каменном городе с двумя детьми — безумие. Евгения несла рюкзак, угощала чаем, дети до сих пор говорят „а помнишь скалы?“»<br><b>— Дмитрий, Казань</b><br><small>тур «Каменный город»</small></div>
+        <div class="card small reveal"><div class="stars">★★★★★</div>«В пещере я паникую в темноте, предупредила заранее. Евгения всю дорогу держала за руку и отвлекала легендами. Кунгур — лучшее за отпуск!»<br><b>— Ольга, СПб</b><br><small>тур «Кунгурская пещера»</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Вопросы и ответы -->
+  <section id="faq" class="section light">
+    <div class="container faq-wrap">
+      <h2 class="script-title">Частые вопросы</h2>
+      <p class="subtitle">Если не нашли свой вопрос — просто напишите мне</p>
+      <details class="faq reveal" open>
+        <summary>Как забронировать тур?</summary>
+        <p>Напишите в Telegram, MAX или форму ниже: даты, сколько вас и какой тур. Отвечаю в течение пары часов и фиксирую день за вами. Предоплата только для выездов за город — 20%.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>Откуда забираете? Я в отеле / на вокзале</summary>
+        <p>Заберу из отеля, с вокзала Пермь-2 или из аэропорта (аэропорт — +1 000 ₽). По городу встречаемся у отеля или на эспланаде — как удобно вам.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>Что уже входит в цену?</summary>
+        <p>Трансфер, входные билеты, чай из термоса и помощь с фото. Никаких магазинов и «доплат на месте» — цена из раздела «Цены» окончательная.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>Что взять с собой на выезды (Кунгур, Каменный город)?</summary>
+        <p>Удобную обувь, куртку по погоде, воду и перекус. В пещере +5 °C круглый год — дам тёплую накидку. Для трекинга берите сухпаёк, остальное — на мне.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>А если дождь или мороз?</summary>
+        <p>Городские туры проводим в любую погоду — дам зонт и скорректирую маршрут. Выезды за город при шторме переносим бесплатно на другой день.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>Можно с детьми? А большая группа?</summary>
+        <p>Да! Детям до 7 лет — бесплатно, маршруты подстраиваю под коляски и усталость. Группы до 8 человек — больше не беру, чтобы всем было слышно и уютно.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="section">
+    <div class="container contacts-box">
+      <h2 class="script-title">Давай подберём твой день!</h2>
+      <p class="contacts-lead">Напиши мне даты — <b>отвечу за 2 часа</b> и честно скажу, что успеем. Если твои даты уже заняты, подскажу, как провести время самой.</p>
+      <div class="steps">
+        <div class="step"><b>1</b><span>Пишешь мне в мессенджер или форму</span></div>
+        <div class="step"><b>2</b><span>Фиксирую дату за тобой, всё бронирую</span></div>
+        <div class="step"><b>3</b><span>Встречаемся — ты отдыхаешь!</span></div>
+      </div>
+      <p><b>Телефон / WhatsApp:</b> +7 (900) 000-00-00<br>
+      <b>Telegram:</b> <a href="https://t.me/evgenia_perm" target="_blank">@evgenia_perm</a><br>
+      <b>MAX:</b> <a href="https://max.ru/evgenia_perm" target="_blank">Написать в MAX</a><br>
+      <b>Почта:</b> privet@evgenia-perm.ru</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/79000000000?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%8F!%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9%20%D1%82%D1%83%D1%80%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%3F%20%D0%9C%D0%BE%D0%B8%20%D0%B4%D0%B0%D1%82%D1%8B..." target="_blank" class="btn btn-whats">Написать в WhatsApp</a>
+        <a href="https://t.me/evgenia_perm" target="_blank" class="btn btn-tg">✈️ Telegram</a>
+        <a href="https://max.ru/evgenia_perm" target="_blank" class="btn btn-max">MAX</a>
+      </div>
+      <form id="leadForm" class="form">
+        <input type="text" id="nameInput" placeholder="Твоё имя" required>
+        <select id="tourSelect" aria-label="Выбери тур">
+          <option value="">Выбери тур…</option>
+          <option>Пермь за 3 часа</option>
+          <option>Арт-Пермь и легенды</option>
+          <option>Кунгурская пещера</option>
+          <option>Каменный город</option>
+          <option>Хохловка и Белогорье</option>
+          <option>Пока не знаю — нужна подсказка</option>
+        </select>
+        <button type="submit" class="btn btn-blue">Хочу на экскурсию!</button>
+      </form>
+      <p id="formMsg" class="form-msg" role="status"></p>
+      <p class="contacts-small">Нажимая кнопку, ты просто отправляешь мне привет — никакой оплаты сейчас. Я напишу лично, не робот.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Евгения — гид по Перми и Пермскому краю</p>
+      <p class="hashtags">#ГидПермь #Пермь #ПермскийКрай #КунгурскаяПещера #КаменныйГород #Хохловка #Белогорье #ЭкскурсииПермь #VisitPerm</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><img id="lightboxImg" alt=""><button class="lightbox-close" id="lightboxClose" aria-label="Закрыть фото">✕</button></div>
+
+  <a href="#contacts" class="sticky-cta" id="stickyCta">💙 Занять место на экскурсию</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
